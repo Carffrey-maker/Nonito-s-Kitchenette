@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nonito’s Kitchenette | Drinks Menu</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #faf7f2;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #8b4513;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+    .container {
+      width: 90%;
+      max-width: 700px;
+      margin: 2rem auto;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+    h1, h2 {
+      color: #5a2e0f;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.1rem;
+    }
+    .info {
+      margin-top: 2rem;
+    }
+    .info p {
+      margin: 8px 0;
+      font-size: 1rem;
+    }
+    footer {
+      text-align: center;
+      margin-top: 2rem;
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Nonito’s Kitchenette</h1>
+    <p>Drinks Menu</p>
+  </header>
+
+  <div class="container">
+    <h2>Our Drinks</h2>
+    <ul>
+      <li><span>Ice Americano</span> <strong>₱90</strong></li>
+      <li><span>White Chocolate Mocha</span> <strong>₱100</strong></li>
+      <li><span>Bombon / Spanish Latte</span> <strong>₱100</strong></li>
+      <li><span>Vanilla Cream</span> <strong>₱100</strong></li>
+      <li><span>Dalgona</span> <strong>₱100</strong></li>
+    </ul>
+
+    <div class="info">
+      <h2>Visit Us</h2>
+      <p><strong>Address:</strong> 1301 Gelinod St. cor Laon Laan, Inside Corner Place Store</p>
+      <p><strong>Opening Hours:</strong> 9:00 AM – 9:00 PM</p>
+      <p><strong>Contact:</strong> 0991 118 7049</p>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Nonito’s Kitchenette | All rights reserved.
+  </footer>
+</body>
+</html>
